@@ -1,0 +1,25 @@
+## Use Cases
+
+## Use Case 1: Log Medication
+- **Who uses it**: Olivia
+- **What she wants**: To track when she takes her medication
+- **How it works**: Olivia opens the app and clicks a button to log the pill
+- **Result**: The app saves the date and time
+
+## Use Case 2: Set Appointment Reminder
+- **Who uses it**: Olivia
+- **What she wants**: To remember her doctor visits
+- **How it works**: Olivia adds a new reminder with the date and time
+- **Result**: The app shows a reminder on the right day
+
+## Use Case 3: Track Symptoms
+- **Who uses it**: Olivia
+- **What she wants**: To write down how she feels each day
+- **How it works**: Olivia selects symptoms and adds a note
+- **Result**: The app saves it so she can look back later
+
+## Use Case 4: View Dashboard
+- **Who uses it**: Olivia
+- **What she wants**: To see al her logs in one place
+- **How it works**: Olivia opens the dashboard screen
+- **Result**: She sees her recent medication logs, symptoms, and her reminders

@@ -1,7 +1,7 @@
-Log Medication
+## Log Medication
 
-Set Appointment Reminder
+## Set Appointment Reminder
 
-Track Symptoms
+## Track Symptoms
 
-View Dashboard
+## View Dashboard

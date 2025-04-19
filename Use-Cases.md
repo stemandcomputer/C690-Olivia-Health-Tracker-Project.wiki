@@ -1,7 +1,7 @@
 ## Use Cases
 
 ## Use Case 1: Log Medication
-- **Who uses it**: Olivia
+- **Who uses it**: The user
 - **What she wants**: To track when she takes her medication
 - **How it works**: Olivia opens the app and clicks a button to log the pill
 - **Result**: The app saves the date and time

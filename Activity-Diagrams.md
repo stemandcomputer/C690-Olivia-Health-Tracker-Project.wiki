@@ -7,5 +7,8 @@
 
 
 ## Track Symptoms
+![image](https://github.com/user-attachments/assets/6cf0a6e3-bfa9-4780-a035-324212d8fa70)
+
 
 ## View Dashboard
+![image](https://github.com/user-attachments/assets/9facff16-727f-4925-b7f7-8fea292b2447)

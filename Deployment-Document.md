@@ -10,6 +10,7 @@ Steps to Deploy the App:
 
 3- Navigate to the OliviaHealthTracker folder:
    cd OliviaHealthTracker
+
 4- Run the app with: 
    dotnet run
 

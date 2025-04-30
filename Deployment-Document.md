@@ -18,8 +18,8 @@ Steps to Deploy the App:
 
 Technologies Used:
 
-.NET Console App
+* .NET Console App
 
-C#
+* C#
 
-GitHub Codespaces
+* GitHub Codespaces

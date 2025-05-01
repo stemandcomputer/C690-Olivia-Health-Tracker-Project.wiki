@@ -9,10 +9,15 @@ This is a .NET 8 console app that lets users log medications, track symptoms, se
 ## Folder & File Structure
 
 
-/OliviaHealthTracker
-  - Program.cs            // main app logic and UI prompts
-  - OliviaHealthTracker.csproj
-README.md                 // basic project info
+/OliviaHealthTracker                // main app folder
+
+  - Program.cs                     // main app logic and UI prompts
+
+  - OliviaHealthTracker.csproj    // Project file for .NET build configuration
+
+README.md                        // basic project info
+
+.gitignore                      // Files and folders ignored by Git
 
 
 ## Main Classes

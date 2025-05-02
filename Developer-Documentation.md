@@ -2,7 +2,7 @@ Developer Documentation
 
 This page is for developers working on the Olivia Health Tracker Console App. It explains how the project is structured, how the code works, and how to add or test new features.
 
-## Project Overview
+Project Overview
 
 This is a .NET 8 console app that lets users log medications, track symptoms, set appointment reminders, and view a summary dashboard. The app runs in the terminal and stores data in memory (Lists).
 

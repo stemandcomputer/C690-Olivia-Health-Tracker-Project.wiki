@@ -8,7 +8,6 @@ This is a .NET 8 console app that lets users log medications, track symptoms, se
 
 ## Folder & File Structure
 
-
 /OliviaHealthTracker                // main app folder
 
   - Program.cs                     // main app logic and UI prompts

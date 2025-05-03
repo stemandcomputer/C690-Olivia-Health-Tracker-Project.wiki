@@ -21,7 +21,6 @@ As Olivia winds down for bed, she feels frustrated with how scattered her health
 
 This application helps users like Olivia track their medications, symptoms, and doctor appointments in one simple interface.
 
-\\
 
 * BR1: Users should be able to track their daily medications to avoid missing or doubling doses.
  

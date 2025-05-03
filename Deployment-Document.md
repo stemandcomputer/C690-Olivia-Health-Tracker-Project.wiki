@@ -26,3 +26,18 @@ Technologies Used:
 
 ---
 
+### Download & Run (ZIP Method)
+
+If you do not want to use GitHub Codespaces, follow these steps:
+
+1. Go to the [Releases page](https://github.com/stemandcomputer/C690-Olivia-Health-Tracker-Project/releases)
+2. Download the `OliviaHealthTracker-v3.0.0.zip` file
+3. Extract the ZIP file to your local machine
+4. Open a terminal inside the extracted folder
+5. Run the following command:
+   ```
+   dotnet run
+   ```
+
+Make sure you have [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download) installed on your machine
+
